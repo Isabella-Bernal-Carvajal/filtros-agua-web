@@ -1,0 +1,59 @@
+import ProductsCard from '@/components/ui/ProductsCard'
+import React from 'react'
+
+export const Products = () => {
+    return (
+        <div className='bg-white px-30 py-19'>
+            <div className='flex justify-between'>
+                <div>
+                    <p className='text-(--red) font-semibold tracking-wider text-sm'>04 / PRODUCTOS</p>
+                    <h2 className='text-[46px] text-(--blue) font-extrabold leading-16'>Nuestra línea de purificadores y filtros</h2>
+                    <p className='text-(--textGray)'>Opciones destacadas para distintos espacios y rutinas.</p>
+                </div>
+                
+                <button className='bg-(--red) text-white rounded-[7px] px-4.75 py-3 flex gap-2.5 items-center cursor-pointer self-end'>
+                    Ver más
+                    <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" className="lucide lucide-circle-chevron-right preview-icon"><circle cx="12" cy="12" r="10"/><path d="m10 8 4 4-4 4"/></svg>
+                </button>
+            </div>
+
+            <div className='py-6 grid grid-cols-4 gap-6'>
+                <ProductsCard 
+                photoSrc='/images/general/pixa-karma-ohDusJpJVzs-unsplash.jpg'
+                alt='imagen logo'
+                category='filtro'
+                title='Producto 1'
+                description='aaaaaaaaaaaaaa'
+                price='11'
+                />
+
+                <ProductsCard 
+                photoSrc='/images/general/pixa-karma-ohDusJpJVzs-unsplash.jpg'
+                alt='imagen logo'
+                category='filtro'
+                title='Producto 1'
+                description='aaaaaaaaaaaaaa'
+                price='11'
+                />
+                
+                <ProductsCard 
+                photoSrc='/images/general/pixa-karma-ohDusJpJVzs-unsplash.jpg'
+                alt='imagen logo'
+                category='filtro'
+                title='Producto 1'
+                description='aaaaaaaaaaaaaa'
+                price='11'
+                />
+
+                <ProductsCard 
+                photoSrc='/images/general/pixa-karma-ohDusJpJVzs-unsplash.jpg'
+                alt='imagen logo'
+                category='filtro'
+                title='Producto 1'
+                description='aaaaaaaaaaaaaa'
+                price='11'
+                />
+            </div>
+        </div>
+    )
+}
