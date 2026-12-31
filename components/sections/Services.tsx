@@ -10,7 +10,7 @@ export const Services = () => {
                 <p className='text-(--textGray)'>Desde la instalación hasta el cambio de cartuchos.</p>
             </div>
 
-            <div className='grid grid-cols-3 gap-6'>
+            <div className='grid lg:grid-cols-3 gap-6'>
                 <Cards number='01' title='Instalación' description='Revisa la conexión y el espacio que necesita tu equipo.'/>
                 <Cards number='02' title='Mantenimiento' description='Consulta cuándo limpiar el equipo y cambiar sus cartuchos.'/>
                 <Cards number='03' title='Repuestos' description='Encuentra los cartuchos compatibles con tu purificador.'/>

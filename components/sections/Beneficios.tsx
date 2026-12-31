@@ -3,14 +3,14 @@ import React from 'react'
 
 export const Beneficios = () => {
     return (
-        <div className='lpy-18.5 lg:px-30 md:px-12 bg-(--backgroundBlue) flex flex-col gap-8'>
+        <div className='py-18.5 lg:px-30 md:px-12 bg-(--backgroundBlue) flex flex-col gap-8'>
             <div className='flex flex-col gap-2'>
                 <p className='text-(--red) font-semibold tracking-wider text-sm'>03 / BENEFICIOS</p>
                 <h2 className='text-[46px] text-(--blue) font-extrabold leading-16'>Que aporta un buen filtro</h2>
                 <p className='text-(--textGray)'>Los beneficios dependen del tipo de filtro y de la calidad del agua de entrada.</p>
             </div>
 
-            <div className='grid grid-cols-3 gap-6'>
+            <div className='grid md:grid-cols-3 gap-6'>
                 <Cards number='01' title='Mejor sabor y olor' description='El carbón activado puede ayudar a reducir el sabor y el olor a cloro.'/>
                 <Cards number='02' title='Menos partículas' description='Un cartucho de sedimentos ayuda a retener partículas suspendidas, como la arena.'/>
                 <Cards number='03' title='Agua filtrada a la mano' description='Con un equipo en la cocina, puedes llenar tu vaso o tu jarra cuando lo necesites.'/>
