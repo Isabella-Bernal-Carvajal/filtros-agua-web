@@ -4,9 +4,9 @@ import Image from 'next/image'
 
 export const AboutUs = () => {
     return (
-        <div className='bg-white lg:px-30 md:px-12 md:py-22 px-5 py-10 flex gap-20'>
+        <div className='bg-white lg:px-30 md:px-12 md:py-22 px-5 py-10 flex gap-14 lg:gap-20'>
             <Image 
-                className='shrink-0 md:h-64 md:w-96 lg:h-94 lg:w-136 rounded-'
+                className='hidden md:block shrink-0 md:h-60 md:w-80 lg:h-94 lg:w-136'
                 src="/images/general/pixa-karma-ohDusJpJVzs-unsplash.jpg"
                 alt='imagen logo'
                 width={100}
@@ -15,7 +15,7 @@ export const AboutUs = () => {
 
             <div className='flex flex-col gap-5'>
                 <p className='text-(--red) font-semibold tracking-wider text-sm'>02 / QUIÉNES SOMOS</p>
-                <h2 className='text-[46px] text-(--blue) font-extrabold leading-12'>Te ayudamos a elegir tu filtro</h2>
+                <h2 className='text-[22px] md:text-[24px] lg:text-[46px] text-(--blue) font-extrabold leading-12'>Te ayudamos a elegir tu filtro</h2>
                 <p className='text-(--textGray)'>El espacio, la fuente de agua y el consumo diario importan. En Aqua Clara te orientamos para elegir un equipo que se ajuste a tu rutina.</p>
                 
                 <div className='flex gap-16'>
