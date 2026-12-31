@@ -2,7 +2,7 @@ import React from 'react'
 
 export const Contact = () => {
     return (
-        <div className='bg-white py-17 px-30 flex justify-between'>
+        <div className='bg-white lg:py-17 lg:px-30 md:px-12 px-5 py-10 flex justify-between'>
             {/* <div>
                 <p className='text-(--red) font-semibold tracking-wider text-sm'>06 / ASESORÍA</p>
                 <h2 className='text-[37px] text-(--blue) font-extrabold leading-16'>¿Qué filtro te conviene?</h2>

@@ -3,7 +3,7 @@ import React from 'react'
 
 export const Beneficios = () => {
     return (
-        <div className='py-18.5 px-30 bg-(--backgroundBlue) flex flex-col gap-8'>
+        <div className='lpy-18.5 lg:px-30 md:px-12 bg-(--backgroundBlue) flex flex-col gap-8'>
             <div className='flex flex-col gap-2'>
                 <p className='text-(--red) font-semibold tracking-wider text-sm'>03 / BENEFICIOS</p>
                 <h2 className='text-[46px] text-(--blue) font-extrabold leading-16'>Que aporta un buen filtro</h2>

@@ -4,9 +4,9 @@ import Image from 'next/image'
 
 export const AboutUs = () => {
     return (
-        <div className='bg-white px-30 py-22 flex gap-20'>
+        <div className='bg-white lg:px-30 md:px-12 md:py-22 px-5 py-10 flex gap-20'>
             <Image 
-                className='shrink-0  h-94 w-136 rounded-'
+                className='shrink-0 md:h-64 md:w-96 lg:h-94 lg:w-136 rounded-'
                 src="/images/general/pixa-karma-ohDusJpJVzs-unsplash.jpg"
                 alt='imagen logo'
                 width={100}
