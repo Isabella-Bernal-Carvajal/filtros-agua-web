@@ -5,11 +5,11 @@ export const Products = () => {
     return (
         <div className='bg-white lg:px-30 md:px-12 md:py-22 px-5 py-10 gap-5 md:gap-9'>
             
-            <div className='flex flex-col gap-3'>
+            <div className='flex flex-col gap-5'>
                 <p className='text-(--red) font-semibold tracking-wider text-[12px] md:text-[16px]'>04 / PRODUCTOS</p>
                 
-                <div className='flex justify-between items-center'>
-                    <div>
+                <div className='flex justify-between items-center '>
+                    <div className='flex flex-col lg:gap-5'>
                         <h2 className='text-[22px] md:text-[24px] lg:text-[46px] text-(--blue) font-extrabold leading-7'>Nuestra línea de purificadores y filtros</h2>
                         <p className='text-(--textGray) text-[16px] md:text-lg'>Opciones destacadas para distintos espacios y rutinas.</p>
                     </div>
