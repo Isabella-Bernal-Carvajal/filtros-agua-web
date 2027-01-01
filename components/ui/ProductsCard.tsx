@@ -23,7 +23,7 @@ export default function ProductsCard({photoSrc, alt, category, title, descriptio
 
             <div className='flex flex-col gap-2 py-2.5 px-3'>
                 <div>
-                    <p className='text-(--red) font-semibold  text-sm tracking-widest uppercase'>{category}</p>
+                    <p className='text-(--red) font-semibold  md:text-sm tracking-widest uppercase'>{category}</p>
                 </div>
 
                 <div>

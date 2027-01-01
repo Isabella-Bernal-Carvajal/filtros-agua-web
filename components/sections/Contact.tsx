@@ -34,9 +34,9 @@ export const Contact = () => {
             </div> */}
 
             <div className='bg-(--blue) px-6 py-8 rounded-2xl flex flex-col gap-3.5'>
-                <p className='text-(--textBlue) font-semibold tracking-wider text-sm'>06 / ASESORÍA</p>
-                <h2 className='text-[37px] text-white font-extrabold leading-10 w-[70%]'>¿Estás interesado en tener nuestros servicios de instalación y mantenimiento?</h2>
-                <p className='text-(--textGray)'>Te acompañamos después de tu compra, desde la instalación hasta el cambio de cartuchos.</p>
+                <p className='text-(--textBlue) font-semibold tracking-wider text-[12px] md:text-[16px]'>06 / ASESORÍA</p>
+                <h2 className='text-[22px] md:text-[24px] lg:text-[40px] text-white font-extrabold leading-12 w-[70%]'>¿Estás interesado en tener nuestros servicios de instalación y mantenimiento?</h2>
+                <p className='text-white text-[16px] md:text-lg'>Te acompañamos después de tu compra, desde la instalación hasta el cambio de cartuchos.</p>
             </div>
         </div>
     )
