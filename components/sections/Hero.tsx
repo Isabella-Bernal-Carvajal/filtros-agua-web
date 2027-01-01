@@ -8,7 +8,7 @@ export const Hero = () => {
             <div className="lg:px-30 px-5 py-10 grid-cols-4 md:px-12 md:py-17 bg-(--backgroundBlue) flex justify-between md:gap-20 md:pt-36">
                 <div className='flex flex-col gap-5'>
                     <div className='flex flex-col gap-3 md:gap-5'>
-                        <p className='text-(--red) font-semibold tracking-wider text-[12px] md:text-sm'>01 / FILTRACIÓN DE AGUA</p>
+                        <p className='text-(--red) font-semibold tracking-wider text-[12px]'>01 / FILTRACIÓN DE AGUA</p>
                         <h1 className='text-(--blue) text-[28px] md:text-[34px] lg:text-[67px] font-extrabold leading-8 lg:leading-20'>Agua limpia para tu hogar y tu negocio</h1>
                         <p className='text-(--textGray) text-[16px] md:text-lg lg:text-[18px]'>Encuentra el purificador adecuado para beber, cocinar y atender a tus clientes con agua filtrada.</p>
                     </div>

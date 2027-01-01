@@ -3,7 +3,7 @@ import React from 'react'
 
 export const Products = () => {
     return (
-        <div className='bg-white lg:px-30 md:px-12 py-19'>
+        <div className='bg-white lg:px-30 md:px-12 md:py-22 px-5 py-10'>
             <div className='flex justify-between'>
                 <div>
                     <p className='text-(--red) font-semibold tracking-wider text-sm'>04 / PRODUCTOS</p>

@@ -3,11 +3,11 @@ import React from 'react'
 
 export const Beneficios = () => {
     return (
-        <div className='py-18.5 lg:px-30 md:px-12 bg-(--backgroundBlue) flex flex-col gap-8'>
+        <div className='lg:px-30 md:px-12 md:py-22 px-5 py-10 bg-(--backgroundBlue) flex flex-col gap-8'>
             <div className='flex flex-col gap-2'>
                 <p className='text-(--red) font-semibold tracking-wider text-sm'>03 / BENEFICIOS</p>
-                <h2 className='text-[46px] text-(--blue) font-extrabold leading-16'>Que aporta un buen filtro</h2>
-                <p className='text-(--textGray)'>Los beneficios dependen del tipo de filtro y de la calidad del agua de entrada.</p>
+                <h2 className='text-[22px] md:text-[24px] lg:text-[46px] text-(--blue) font-extrabold leading-16'>Que aporta un buen filtro</h2>
+                <p className='text-(--textGray) text-[16px] md:text-lg lg:text-[18px]'>Los beneficios dependen del tipo de filtro y de la calidad del agua de entrada.</p>
             </div>
 
             <div className='grid md:grid-cols-3 gap-6'>
