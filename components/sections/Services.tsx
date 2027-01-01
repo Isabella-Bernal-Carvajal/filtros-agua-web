@@ -7,8 +7,8 @@ export const Services = () => {
             <div className='flex flex-col gap-2'>
                 <p className='text-(--red) font-semibold tracking-wider text-[12px] md:text-[16px]'>05 / SERVICIOS POSVENTA</p>
                 <div>
-                    <h2 className='text-[22px] md:text-[24px] lg:text-[46px] text-(--blue) font-extrabold leading-7'>Te acompañamos después de tu compra</h2>
-                    <p className='text-(--textGray) text-[16px] md:text-lg lg:text-[18px]'>Desde la instalación hasta el cambio de cartuchos.</p>
+                    <h2 className='text-[22px] md:text-[24px] lg:text-[46px] text-(--blue) font-extrabold'>Te acompañamos después de tu compra</h2>
+                    <p className='text-(--textGray) text-[16px] md:text-lg'>Desde la instalación hasta el cambio de cartuchos.</p>
                 </div>
             </div>
 

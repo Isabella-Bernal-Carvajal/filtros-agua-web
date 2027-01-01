@@ -23,13 +23,13 @@ export default function ProductsCard({photoSrc, alt, category, title, descriptio
 
             <div className='flex flex-col gap-2 py-2.5 px-3'>
                 <div>
-                    <p className='text-(--red) font-semibold  md:text-sm tracking-widest uppercase'>{category}</p>
+                    <p className='text-(--red) font-semibold text-[14px] md:text-[18px] tracking-widest uppercase'>{category}</p>
                 </div>
 
                 <div>
-                    <h3 className='text-[24px] text-(--blue) font-bold'>{title}</h3>
+                    <h3 className='text-(--blue) font-bold text-[16px] md:text-[20px]'>{title}</h3>
                     <p className='text-(--textGray)'>{description}</p>
-                    <p className='text-[20px] font-semibold text-(--blue)'>COP${price}</p>
+                    <p className='text-[20px] font-semibold text-(--blue) text-sm md:text-[17px]'>COP${price}</p>
                 </div>
             </div>
         </div>

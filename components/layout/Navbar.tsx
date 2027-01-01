@@ -66,7 +66,7 @@ const Navbar = () => {
 
             {/* Botón */}
             <a
-                href="#contacto"
+                href="#Contacto"
                 className="bg-(--red) text-white font-semibold text-sm tracking-wider rounded-[7px] px-4 py-2 flex gap-2.5 items-center justify-self-end"
             >
                 Asesoría ↗
